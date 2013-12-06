@@ -9,6 +9,6 @@ At this moment remain notimplemented nex features:
 * Statement's labels ("lable:{ break lable; }")
 * "With" block
 * Standart Errors collection
-* Fields attributes (eg. [[NotEnumerable]])
+* Fields attributes (eg. \[\[NotEnumerable\]\])
 * Strict mode (but undefined field already not overwritable)
 * Standard classes collection
