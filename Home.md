@@ -1,6 +1,6 @@
 NiL.JS is open source JavaScript engine.
 
-Nil.JS written on C# without any native code. 
+Nil.JS written on C# without any native code. **NiL.JS is not interpretator!**
 
 **NiL.IS currently in development stage!**
 
