@@ -1,5 +1,3 @@
-### Samples
-
 ## Declaring global variable
 
 **C\#**
