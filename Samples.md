@@ -106,6 +106,6 @@
 
 > var script = new Script("function add(a, b, c){ return a + b + c; }");
 
-> var addFn = (Func<int, int, int, int>)(script.Context.GetVariable("add").Value as NiL.JS.Core.BaseTypes.Function).MakeDelegate(typeof(Func<int, int, int, int>));
+> var addFn = (Func\<int, int, int, int\>)(script.Context.GetVariable("add").Value as NiL.JS.Core.BaseTypes.Function).MakeDelegate(typeof(Func\<int, int, int, int\>));
 
 > System.Windows.Forms.MessageBox.Show(addFn(1, 2, 3).ToString());
