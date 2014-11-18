@@ -159,3 +159,17 @@ var addFn = script.Context.GetVariable("add").Value as NiL.JS.Core.BaseTypes.Fun
 `
 System.Windows.Forms.MessageBox.Show(wrapFn.Invoke(new NiL.JS.Core.Arguments { NiL.JS.Core.TypeProxing.TypeProxy.Proxy(new[]{1,2,3,4}) }).ToString());
 `
+
+## Create delegate for JS-function
+
+`
+var script = new Script("function add(a, b, c){ return a + b + c; }");
+`
+
+`
+var addFn = (Func<int, int, int, int>)(script.Context.GetVariable("add").Value as NiL.JS.Core.BaseTypes.Function).MakeDelegate(typeof(Func<int, int, int, int>));
+`
+
+`
+System.Windows.Forms.MessageBox.Show(addFn(1, 2, 3).ToString());
+`
