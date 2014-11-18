@@ -62,9 +62,9 @@
 
 > var script = new Script("function unwrap(value){ return value.Value; }"); // Fields, Properties, Methods and Events are available directly, without extra syntax
 
-> var wrapFn = script.Context.GetVariable("unwrap").Value as NiL.JS.Core.BaseTypes.Function;
+> var unwrapFn = script.Context.GetVariable("unwrap").Value as NiL.JS.Core.BaseTypes.Function;
 
-> System.Windows.Forms.MessageBox.Show(wrapFn.Invoke(new NiL.JS.Core.Arguments { NiL.JS.Core.TypeProxing.TypeProxy.Proxy(new { Value = "Hello" }) }).ToString());
+> System.Windows.Forms.MessageBox.Show(unwrapFn.Invoke(new NiL.JS.Core.Arguments { NiL.JS.Core.TypeProxing.TypeProxy.Proxy(new { Value = "Hello" }) }).ToString());
 
 **As constructor**
 
@@ -100,7 +100,7 @@
 
 > var addFn = script.Context.GetVariable("add").Value as NiL.JS.Core.BaseTypes.Function;
 
-> System.Windows.Forms.MessageBox.Show(wrapFn.Invoke(new NiL.JS.Core.Arguments { NiL.JS.Core.TypeProxing.TypeProxy.Proxy(new[]{1,2,3,4}) }).ToString());
+> System.Windows.Forms.MessageBox.Show(addFn.Invoke(new NiL.JS.Core.Arguments { NiL.JS.Core.TypeProxing.TypeProxy.Proxy(new[]{1,2,3,4}) }).ToString());
 
 ## Create delegate for JS-function
 
