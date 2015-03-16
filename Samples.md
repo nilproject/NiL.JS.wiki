@@ -32,7 +32,7 @@
 
 > var script = new Script("function message(){ return 'Hello, world!'; }");
 
-> var messageFn = script.Context.GetVariable("message").Value as NiL.JS.Core.BaseTypes.Function;
+> var messageFn = script.Context.GetVariable("message").Value as NiL.JS.BaseLibrary.Function;
 
 > System.Windows.Forms.MessageBox.Show(messageFn.Invoke(null).ToString());
 
@@ -40,7 +40,7 @@
 
 > var script = new Script("function add(a, b){ return a + b; }");
 
-> var addFn = script.Context.GetVariable("add").Value as NiL.JS.Core.BaseTypes.Function;
+> var addFn = script.Context.GetVariable("add").Value as NiL.JS.BaseLibrary.Function;
 
 > System.Windows.Forms.MessageBox.Show(addFn.Invoke(new NiL.JS.Core.Arguments { 1, 2 }).ToString());
 
@@ -50,7 +50,7 @@
 
 > var script = new Script("function wrap(value){ return { value : value }; }");
 
-> var wrapFn = script.Context.GetVariable("wrap").Value as NiL.JS.Core.BaseTypes.Function;
+> var wrapFn = script.Context.GetVariable("wrap").Value as NiL.JS.BaseLibrary.Function;
 
 > System.Windows.Forms.MessageBox.Show(wrapFn.Invoke(new NiL.JS.Core.Arguments { "Hello" }).GetMember("value").ToString());
 
@@ -62,7 +62,7 @@
 
 > var script = new Script("function unwrap(value){ return value.Value; }"); // Fields, Properties, Methods and Events are available directly, without extra syntax
 
-> var unwrapFn = script.Context.GetVariable("unwrap").Value as NiL.JS.Core.BaseTypes.Function;
+> var unwrapFn = script.Context.GetVariable("unwrap").Value as NiL.JS.BaseLibrary.Function;
 
 > System.Windows.Forms.MessageBox.Show(unwrapFn.Invoke(new NiL.JS.Core.Arguments { NiL.JS.Core.TypeProxing.TypeProxy.Proxy(new { Value = "Hello" }) }).ToString());
 
@@ -98,7 +98,7 @@
 
 > }");
 
-> var addFn = script.Context.GetVariable("add").Value as NiL.JS.Core.BaseTypes.Function;
+> var addFn = script.Context.GetVariable("add").Value as NiL.JS.BaseLibrary.Function;
 
 > System.Windows.Forms.MessageBox.Show(addFn.Invoke(new NiL.JS.Core.Arguments { NiL.JS.Core.TypeProxing.TypeProxy.Proxy(new[]{1,2,3,4}) }).ToString());
 
