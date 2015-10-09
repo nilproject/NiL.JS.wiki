@@ -110,7 +110,7 @@
 
 > System.Windows.Forms.MessageBox.Show(addFn(1, 2, 3).ToString());
 
-## Add you own syntax extension
+## Add you own syntax extension (Dev brunch only)
 
 **Define class of your statement** 
 >        [CustomCodeFragment]
