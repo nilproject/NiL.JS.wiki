@@ -112,7 +112,7 @@
 
 ## Add you own syntax extension (Dev brunch only)
 
-**Define class of your statement** 
+**Declare class of your statement** 
 >        [CustomCodeFragment]
 >        public sealed class UsingStatement : NiL.JS.Core.CodeNode
 >        {
