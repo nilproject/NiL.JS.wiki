@@ -14,7 +14,7 @@
 
 * IsDefined renamed to Defined
 
-* JSValue.As<T>(...) now extension. Implemented in namespace NiL.JS.Extensions
+* JSValue.As < T >(...) now extension. Implemented in namespace NiL.JS.Extensions
 
 * All implementations of nodes of code renamed.
 
