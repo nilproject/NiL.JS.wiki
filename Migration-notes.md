@@ -6,7 +6,7 @@
 
 * Methods GetMember(...), SetMember(...) and DeleteMember(...) renamed to (Get/Set/Delete)Property(...).
 
-* JSValue (JSObject) implements IEnumerable<KeyValuePair<string, JSValue>> instead of IEnumerable<string>
+* JSValue (JSObject) implements IEnumerable < KeyValuePair < string, JSValue > > instead of IEnumerable < string >
 
 * Instead of method TypeProxy.Proxy(...) added two methods: JSValue.Marshal(...) and JSValue.Wrap(...).
 
